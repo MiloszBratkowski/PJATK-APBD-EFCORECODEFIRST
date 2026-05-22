@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PJATK-APBD-EFCORECODEFIRST", "PJATK-APBD-EFCORECODEFIRST.csproj", "{6F93DD6E-29A9-4277-A47A-143332C5901E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F93DD6E-29A9-4277-A47A-143332C5901E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F93DD6E-29A9-4277-A47A-143332C5901E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F93DD6E-29A9-4277-A47A-143332C5901E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F93DD6E-29A9-4277-A47A-143332C5901E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

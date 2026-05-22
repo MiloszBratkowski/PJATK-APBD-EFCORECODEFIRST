@@ -1,0 +1,6 @@
+@PJATK_APBD_EFCORECODEFIRST_HostAddress = http://localhost:5204
+
+GET {{PJATK_APBD_EFCORECODEFIRST_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
